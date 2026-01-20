@@ -2,6 +2,7 @@ package Package1_For_Access_Modifier;
 
 public class Class2 extends Class1{
     public void class2Method(){
+        System.out.println("Executing Class2.class2Method()");
         //Able to use public and static variables outside a class but within a same package
         //by extending Class1
         //Also we can use the static varible by importing the PackageName.ClassName.VariableName
